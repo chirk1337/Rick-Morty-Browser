@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		6EF7CFEE2E8499E0001ADFE4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6EF7CFCC2E8499DE001ADFE4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6EF7CFD32E8499DE001ADFE4;
+			remoteInfo = "Rick & Morty browser";
+		};
+		6EF7CFF82E8499E0001ADFE4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6EF7CFCC2E8499DE001ADFE4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6EF7CFD32E8499DE001ADFE4;
+			remoteInfo = "Rick & Morty browser";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6EF7CFD42E8499DE001ADFE4 /* Rick & Morty browser.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Rick & Morty browser.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6EF7CFED2E8499E0001ADFE4 /* Rick & Morty browserTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Rick & Morty browserTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6EF7CFF72E8499E0001ADFE4 /* Rick & Morty browserUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Rick & Morty browserUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6EF7CFFF2E8499E0001ADFE4 /* Exceptions for "Rick & Morty browser" folder in "Rick & Morty browser" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6EF7CFD32E8499DE001ADFE4 /* Rick & Morty browser */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6EF7CFD62E8499DE001ADFE4 /* Rick & Morty browser */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6EF7CFFF2E8499E0001ADFE4 /* Exceptions for "Rick & Morty browser" folder in "Rick & Morty browser" target */,
+			);
+			path = "Rick & Morty browser";
+			sourceTree = "<group>";
+		};
+		6EF7CFF02E8499E0001ADFE4 /* Rick & Morty browserTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Rick & Morty browserTests";
+			sourceTree = "<group>";
+		};
+		6EF7CFFA2E8499E0001ADFE4 /* Rick & Morty browserUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Rick & Morty browserUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6EF7CFD12E8499DE001ADFE4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EF7CFEA2E8499E0001ADFE4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EF7CFF42E8499E0001ADFE4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6EF7CFCB2E8499DE001ADFE4 = {
+			isa = PBXGroup;
+			children = (
+				6EF7CFD62E8499DE001ADFE4 /* Rick & Morty browser */,
+				6EF7CFF02E8499E0001ADFE4 /* Rick & Morty browserTests */,
+				6EF7CFFA2E8499E0001ADFE4 /* Rick & Morty browserUITests */,
+				6EF7CFD52E8499DE001ADFE4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6EF7CFD52E8499DE001ADFE4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6EF7CFD42E8499DE001ADFE4 /* Rick & Morty browser.app */,
+				6EF7CFED2E8499E0001ADFE4 /* Rick & Morty browserTests.xctest */,
+				6EF7CFF72E8499E0001ADFE4 /* Rick & Morty browserUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6EF7CFD32E8499DE001ADFE4 /* Rick & Morty browser */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6EF7D0002E8499E0001ADFE4 /* Build configuration list for PBXNativeTarget "Rick & Morty browser" */;
+			buildPhases = (
+				6EF7CFD02E8499DE001ADFE4 /* Sources */,
+				6EF7CFD12E8499DE001ADFE4 /* Frameworks */,
+				6EF7CFD22E8499DE001ADFE4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6EF7CFD62E8499DE001ADFE4 /* Rick & Morty browser */,
+			);
+			name = "Rick & Morty browser";
+			packageProductDependencies = (
+			);
+			productName = "Rick & Morty browser";
+			productReference = 6EF7CFD42E8499DE001ADFE4 /* Rick & Morty browser.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6EF7CFEC2E8499E0001ADFE4 /* Rick & Morty browserTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6EF7D0052E8499E0001ADFE4 /* Build configuration list for PBXNativeTarget "Rick & Morty browserTests" */;
+			buildPhases = (
+				6EF7CFE92E8499E0001ADFE4 /* Sources */,
+				6EF7CFEA2E8499E0001ADFE4 /* Frameworks */,
+				6EF7CFEB2E8499E0001ADFE4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6EF7CFEF2E8499E0001ADFE4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6EF7CFF02E8499E0001ADFE4 /* Rick & Morty browserTests */,
+			);
+			name = "Rick & Morty browserTests";
+			packageProductDependencies = (
+			);
+			productName = "Rick & Morty browserTests";
+			productReference = 6EF7CFED2E8499E0001ADFE4 /* Rick & Morty browserTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6EF7CFF62E8499E0001ADFE4 /* Rick & Morty browserUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6EF7D0082E8499E0001ADFE4 /* Build configuration list for PBXNativeTarget "Rick & Morty browserUITests" */;
+			buildPhases = (
+				6EF7CFF32E8499E0001ADFE4 /* Sources */,
+				6EF7CFF42E8499E0001ADFE4 /* Frameworks */,
+				6EF7CFF52E8499E0001ADFE4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6EF7CFF92E8499E0001ADFE4 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				6EF7CFFA2E8499E0001ADFE4 /* Rick & Morty browserUITests */,
+			);
+			name = "Rick & Morty browserUITests";
+			packageProductDependencies = (
+			);
+			productName = "Rick & Morty browserUITests";
+			productReference = 6EF7CFF72E8499E0001ADFE4 /* Rick & Morty browserUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6EF7CFCC2E8499DE001ADFE4 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					6EF7CFD32E8499DE001ADFE4 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					6EF7CFEC2E8499E0001ADFE4 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 6EF7CFD32E8499DE001ADFE4;
+					};
+					6EF7CFF62E8499E0001ADFE4 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 6EF7CFD32E8499DE001ADFE4;
+					};
+				};
+			};
+			buildConfigurationList = 6EF7CFCF2E8499DE001ADFE4 /* Build configuration list for PBXProject "Rick & Morty browser" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6EF7CFCB2E8499DE001ADFE4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6EF7CFD52E8499DE001ADFE4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6EF7CFD32E8499DE001ADFE4 /* Rick & Morty browser */,
+				6EF7CFEC2E8499E0001ADFE4 /* Rick & Morty browserTests */,
+				6EF7CFF62E8499E0001ADFE4 /* Rick & Morty browserUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6EF7CFD22E8499DE001ADFE4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EF7CFEB2E8499E0001ADFE4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EF7CFF52E8499E0001ADFE4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6EF7CFD02E8499DE001ADFE4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EF7CFE92E8499E0001ADFE4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6EF7CFF32E8499E0001ADFE4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6EF7CFEF2E8499E0001ADFE4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6EF7CFD32E8499DE001ADFE4 /* Rick & Morty browser */;
+			targetProxy = 6EF7CFEE2E8499E0001ADFE4 /* PBXContainerItemProxy */;
+		};
+		6EF7CFF92E8499E0001ADFE4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6EF7CFD32E8499DE001ADFE4 /* Rick & Morty browser */;
+			targetProxy = 6EF7CFF82E8499E0001ADFE4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6EF7D0012E8499E0001ADFE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VQAMW9UBY5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Rick & Morty browser/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Chirik1337.Rick---Morty-browser";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6EF7D0022E8499E0001ADFE4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VQAMW9UBY5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Rick & Morty browser/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Chirik1337.Rick---Morty-browser";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6EF7D0032E8499E0001ADFE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = VQAMW9UBY5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6EF7D0042E8499E0001ADFE4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = VQAMW9UBY5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6EF7D0062E8499E0001ADFE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VQAMW9UBY5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Chirik1337.Rick---Morty-browserTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Rick & Morty browser.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Rick & Morty browser";
+			};
+			name = Debug;
+		};
+		6EF7D0072E8499E0001ADFE4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VQAMW9UBY5;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Chirik1337.Rick---Morty-browserTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Rick & Morty browser.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Rick & Morty browser";
+			};
+			name = Release;
+		};
+		6EF7D0092E8499E0001ADFE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VQAMW9UBY5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Chirik1337.Rick---Morty-browserUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Rick & Morty browser";
+			};
+			name = Debug;
+		};
+		6EF7D00A2E8499E0001ADFE4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = VQAMW9UBY5;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Chirik1337.Rick---Morty-browserUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Rick & Morty browser";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6EF7CFCF2E8499DE001ADFE4 /* Build configuration list for PBXProject "Rick & Morty browser" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6EF7D0032E8499E0001ADFE4 /* Debug */,
+				6EF7D0042E8499E0001ADFE4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6EF7D0002E8499E0001ADFE4 /* Build configuration list for PBXNativeTarget "Rick & Morty browser" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6EF7D0012E8499E0001ADFE4 /* Debug */,
+				6EF7D0022E8499E0001ADFE4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6EF7D0052E8499E0001ADFE4 /* Build configuration list for PBXNativeTarget "Rick & Morty browserTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6EF7D0062E8499E0001ADFE4 /* Debug */,
+				6EF7D0072E8499E0001ADFE4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6EF7D0082E8499E0001ADFE4 /* Build configuration list for PBXNativeTarget "Rick & Morty browserUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6EF7D0092E8499E0001ADFE4 /* Debug */,
+				6EF7D00A2E8499E0001ADFE4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6EF7CFCC2E8499DE001ADFE4 /* Project object */;
+}
