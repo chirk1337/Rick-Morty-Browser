@@ -20,7 +20,7 @@ protocol ViewModelRMProtocol {
     func didSelectItem(at index: Int)
     func loadNextPageIfNeeded(currentIndex: Int)
 }
-
+@MainActor
 final class ViewModelRM: ViewModelRMProtocol {
     var onItems: (([GeneralRMViewModel]) -> Void)?
     var onLoading: ((Bool) -> Void)?
@@ -31,7 +31,7 @@ final class ViewModelRM: ViewModelRMProtocol {
     private var characters: [RMCharacter] = []
     private var items: [GeneralRMViewModel] = []
     private var page = 1
-    private var isloading = true
+    private var isloading = false
     private var hasMore = false
     
     init(service: RMCharacterServicing) {
@@ -68,14 +68,18 @@ final class ViewModelRM: ViewModelRMProtocol {
         guard !isloading else { return }
         isloading = true
         onLoading?(true)
+
+        
         
         service.fetchCharacters(page: page) { [weak self] result in
             guard let self = self else { return }
-            self.isloading = true
-            self.onLoading?(false)
+            
             switch result {
             case.success(let pageData):
-                DispatchQueue.main.async {
+                Task { @MainActor in
+                    self.isloading = false
+                    self.onLoading?(false)
+                    
                     if reset {
                         self.characters = pageData.results
                         self.items = pageData.results.map(GeneralRMViewModel.init(character:))
@@ -88,9 +92,11 @@ final class ViewModelRM: ViewModelRMProtocol {
                     self.onItems?(self.items)
                 }
             case .failure(let error):
-                DispatchQueue.main.async {
-                    self.onError?(error.localizedDescription)
-                }
+                Task { @MainActor in 
+                self.isloading = false
+                self.onLoading?(false)
+                self.onError?(error.localizedDescription)
+            }
             }
         }
     }

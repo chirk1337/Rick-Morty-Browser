@@ -14,6 +14,7 @@ struct RMCharacter: Decodable, Hashable {
     let species: String
     let gender: Gender
     let image: URL
+    let episode: [URL]
 
     enum Status: String, Decodable {
         case alive = "Alive"

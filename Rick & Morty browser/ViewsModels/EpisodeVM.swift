@@ -6,3 +6,10 @@
 //
 
 import Foundation
+
+struct EpisodeVM {
+    let id: Int
+    let code: String  // "S01E01"
+    let name: String
+    let airDate: String
+}
